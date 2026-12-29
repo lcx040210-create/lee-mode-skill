@@ -1,0 +1,5 @@
+name: lee_mode
+title: Lee Mode（pstack 的 Muse 适配版）
+description: Rigorous engineering router adapted from poteto's pstack for Muse and Lee's workflows. Use for non-trivial coding, building, debugging, refactoring, long or unattended runs, and delivery verification, or when Lee says lee-mode, pstack, or 土豆姐模式. Routes the task to one playbook (investigation, bug fix, feature, prototype, autonomous run, delivery), applies named principles only when they change a decision, delegates disjoint slices to fresh subagents while the main agent owns review, and proves the result on the real artifact Lee can see. Publishing, spending, deleting, signing up, and account actions still need Lee's approval.
+category: Engineering
+include_in_prompt: true
